@@ -1,7 +1,7 @@
 {
-  "minVersion": "1.0.0",
+  "minVersion": "1.0.1",
   "latestVersion": "1.0.0",
-  "blocked": false,
-  "message": " نسخه جدید و اجباری منتشر شده است. برای دریافت نسخه جدید با امید تماس بگیرید ",
+  "blocked": true,
+  "message": " Internet connection error ",
   "updatedAt": "2026-12-24"
 }
